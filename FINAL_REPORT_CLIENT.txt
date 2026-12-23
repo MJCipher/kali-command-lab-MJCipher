@@ -1,0 +1,21 @@
+=== OPERATION COMPASS FINAL REPORT ===
+Analyst host: kali
+Lab IP: X.X.X.X
+Gateway: X.X.X.X
+Target: scanme.nmap.org
+Target IP: X.X.X.X
+--- Open ports ---
+22/tcp open ssh OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13 (Ubuntu Linux; protocol 2.0)
+80/tcp open http Apache httpd 2.4.7 ((Ubuntu))
+9929/tcp open nping-echo Nping echo
+31337/tcp open tcpwrapped
+--- HTTP headers ---
+HTTP/1.1 200 OK
+Date: (current date and time)
+Server: Apache/2.4.7 (Ubuntu)
+Content-Type: text/html
+--- Packets captured ---
+20
+--- Decoded flag ---
+FLAG{Kali_Linux_Master}
+=== END ===
